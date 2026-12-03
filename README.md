@@ -81,7 +81,7 @@ idempotency) is implemented in `initiate_refund`.
 - Approval gating needs both halves: tools labeled
   `{"readOnlyHint": false, "destructiveHint": true}` on the server, and
   named in `require_approval_for_tools` in the agent config.
-- **One model only: Gemini 2.5 Flash** - root agent and all sub-agents
+- **One model only: Gemini 3.5 Flash Lite** - root agent and all sub-agents
   (sub-agents share the root model; there is no per-sub-agent routing).
 - Sandbox = **Daytona only**, with its own API key
   (`write:sandboxes`, `write:snapshots` scopes).
@@ -155,7 +155,8 @@ npx @truefoundry/trueforge@latest   # Node 22.14+ ; or use the hosted workspace
    commit SHA once stable. Skills require the sandbox to be on.
 6. Create the agent from `agent/agent-config.json`, pasting
    `agent/system-prompt.md` as the instructions. Copy the exact
-   Gemini 2.5 Flash name from the model selector.
+   Gemini 3.5 Flash Lite name from the model selector (deployed agent
+   uses the selector string `gemini-3-5-flash-lite`).
 7. **Gate G1**: on the agent's Overview tab, confirm `initiate_refund`
    and `update_address` show as gated; Deny once and confirm the data
    files are unchanged.

@@ -25,8 +25,8 @@ the agent can be recreated identically on deploy day.
    the public GitHub repo (path to each folder under `skills/`), and pin
    the commit SHA once stable. Skills need the Daytona sandbox enabled.
 5. Create the agent from `agent-config.json`, pasting `system-prompt.md`
-   as the instructions. Copy the exact Gemini 2.5 Flash model name from
-   the model selector.
+   as the instructions. Copy the exact Gemini 3.5 Flash Lite model name
+   from the model selector (deployed agent uses `gemini-3-5-flash-lite`).
 6. Gate G1 check: on the agent's Overview tab, confirm `initiate_refund`
    and `update_address` show as approval-gated; run one read tool (no
    prompt) and one write tool (must pause with Allow/Deny); press Deny and
