@@ -1,4 +1,12 @@
 .env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+keys/
+secrets/
 __pycache__/
 .pytest_cache/
 *.pyc
