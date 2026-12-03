@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+.DS_Store
+*.log
+# Runtime state: the audit logs are written by the servers on every tool call.
+**/data/audit_log.jsonl
+# Live data files are restored from data/seed/ by reset_demo.py before demos.
